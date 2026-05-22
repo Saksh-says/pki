@@ -1,0 +1,7 @@
+openssl enc -des-cbc -provider legacy -provider default -in pat.sh -out pat.enc
+here pat.sh is plainfile name
+
+openssl enc -des-cbc -d -provider legacy -provider default -in pat.enc -out pat.dec
+ 
+diff pat.sh pat.dec
+
